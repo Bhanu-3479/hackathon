@@ -1,0 +1,8 @@
+{
+  "name": "Multi-Tenant Hospital",
+  "description": "A comprehensive multi-tenant hospital management system featuring patient records, appointment scheduling, and AI-powered medical image enhancement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
